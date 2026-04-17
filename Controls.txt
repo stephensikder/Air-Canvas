@@ -1,0 +1,6 @@
+Index Finger Up → Draw
+Two Fingers → Select Color
+Pinch (Thumb + Index) → Erase
+Press S → Save Drawing
+Press C → Clear Canvas
+Press Q / ESC → Exit
